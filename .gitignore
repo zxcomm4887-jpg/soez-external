@@ -1,6 +1,10 @@
 .vs/
-bin/
-obj/
+build/
 x64/
 Debug/
 Release/
+*.obj
+*.pdb
+*.tlog
+*.ipdb
+*.iobj
